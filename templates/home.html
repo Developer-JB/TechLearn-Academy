@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block content %}
+
+    <table>
+        <thead>
+            <tr>
+                <td>Total Courses</td>
+                <td>Total Trainers</td>
+                <td>Total Students</td>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>{{courses}}</td>
+                <td>{{trainers}}</td>
+                <td>{{students}}</td>
+            </tr>
+        </tbody>
+    </table>
+    
+{% endblock %}

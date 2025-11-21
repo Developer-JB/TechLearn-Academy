@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block content %}
+    <table>
+        <thead>
+            <tr>
+                <td>Full name</td>
+                <td>Expertise</td>
+                <td>Email</td>
+                <td>Trainer Image</td>
+            </tr>
+        </thead>
+        <tbody>
+            {% for trainer in trainers %}
+            <tr>
+                <td>{{trainer.full_name}}</td>
+                <td>{{trainer.expertise}}</td>
+                <td>{{trainer.email}}</td>
+                <td><img style="width: 50px;" src="{{trainer.trainer_photo.url}}"></td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+{% endblock %}

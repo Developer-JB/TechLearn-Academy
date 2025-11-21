@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+
+{% load static %}
+
+{% block content %}
+    <table>
+        <thead>
+            <tr>
+                <td>Course name</td>
+                <td>Duration (Weeks)</td>
+                <td>Description</td>
+                <td>Image</td>
+            </tr>
+        </thead>
+        <tbody>
+            {% for course in courses %}
+            <tr>
+                <td>{{course.course_name}}</td>
+                <td>{{course.duration}}</td>
+                <td>{{course.description}}</td>
+                <td><img style="width: 50px;" src="{{course.course_image.url}}"></td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+{% endblock %}
